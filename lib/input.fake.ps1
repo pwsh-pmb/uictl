@@ -15,6 +15,9 @@ function Find-VirtualKeyNumber($vkName) {
 
 $Script:User32DllKeybdEvent = Import-SystemDllFunc user32.dll `
   void keybd_event 'uint bVk, uint bScan, int dwFlags, int dwExtraInfo'
+# ATTN: ^-- Deprecated and limited reliability: May fail for modern-ish keys
+#   like AltGr, Fn, or media keys. Ignores keyboard layout and IME.
+# :TODO: Consider SendInput instead.
 
 
 function Send-SingleBasicKeyboardEvent($Key, $Flags) {
