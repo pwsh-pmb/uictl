@@ -42,6 +42,15 @@ Run `uictl.cmd` to start the REPL.
 
 
 
+Development
+-----------
+
+I'm developing this on Ubuntu, so for the parts that are easy to make
+work without a real Windows desktop, I'll try and make it work on both.
+Some developer-only stuff may also be Ubuntu-only, or may assume you
+have [GnuWin32](https://gnuwin32.sourceforge.net/) installed.
+
+
 
 Known issues
 ------------

@@ -1,9 +1,11 @@
 # -*- coding: utf-8, tab-width: 2 -*-
 
+
 function Debug-HeadAndTail {
   param([int]$Head, [int]$Tail, [string]$CmdName,
     [Parameter(ValueFromRemainingArguments)][string[]]$CmdArgs)
   Write-Host "Debug-HeadAndTail: $CmdName $CmdArgs"
+  # You're debugging => you're a developer => you should have GnuWin32.
   $output = & $CmdName $CmdArgs | & uniq.exe -c | & nl.exe -ba
   $output | & head.exe --lines=$Head
   $output | & tail.exe --lines=$Tail
