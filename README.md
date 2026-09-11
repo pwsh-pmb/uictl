@@ -13,7 +13,9 @@ PowerShell functions to interact with the Windows UI.
 Install
 -------
 
-* You need Windows 11 or later, with PowerShell 5.1 or later.
+* You need Windows 11 or later, with PowerShell 7 or later.
+  * Windows 11 ships with the older PS v5.1. To install PS v7:
+    `winget.exe install Microsoft.PowerShell`
 * Clone this repo as: `%LocalAppData%\pwsh_modules\gh\pwsh-pmb\uictl\main`
   * ⚠ I learned the hard way that you cannot use your WSL2 Ubuntu guest
     to just clone onto `/mnt/c/…`: WSL will sabotage the attempt and give
